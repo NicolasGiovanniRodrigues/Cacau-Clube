@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #4b2d24;
+  font-family: Georgia, serif;
+  color: #f5e6dc;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #3a1f17, #5a3329);
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+}
+
+.logo-img {
+  width: 50px;
+  border-radius: 12px;
+}
+
+.search {
+  width: 200px;
+  height: 18px;
+  background: #e6ded8;
+  border-radius: 20px;
+}
+
+/* CARD */
+.top-card {
+  background: #8a6a5d;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.label {
+  background: #a78b7e;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.products {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.product {
+  background: #f6eee7;
+  color: #5a392f;
+  border-radius: 14px;
+  padding: 10px;
+  width: 120px;
+  text-align: center;
+}
+
+.product .img {
+  height: 80px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 6px;
+}
+
+/* SUAS IMAGENS */
+.product:nth-child(1) .img { background-image: url('image 2.png'); }
+.product:nth-child(2) .img { background-image: url('image 3.png'); }
+.product:nth-child(3) .img { background-image: url('image 4.png'); }
+.product:nth-child(4) .img { background-image: url('image 5.png'); }
+.product:nth-child(5) .img { background-image: url('image 6.png'); }
+
+/* PLANOS */
+.plans {
+  background: #efe2c7;
+  color: #5a392f;
+  text-align: center;
+  padding: 35px 20px;
+  border-radius: 14px;
+  margin: 20px;
+}
+
+.btn {
+  display: block;
+  width: 260px;
+  margin: 14px auto;
+  padding: 12px;
+  border-radius: 30px;
+  background: #4a2d25;
+  color: white;
+  text-decoration: none;
+}
+
+/* RECEITAS */
+.recipes {
+  background: #6a4638;
+  padding: 30px;
+  border-radius: 14px;
+  margin: 20px;
+}
+
+.recipes h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.text {
+  margin-bottom: 25px;
+}
+
+/* INFO */
+.info {
+  background: #9a7a6e;
+  padding: 30px;
+  border-radius: 14px;
+  margin: 20px;
+  text-align: center;
+}
+
+.info ul {
+  max-width: 500px;
+  margin: 10px auto 20px;
+  text-align: left;
+}
+
+/* DIFERENCIAIS */
+.diff {
+  background: #9a7a6e;
+  border-top: 4px solid #2b7cff;
+  padding: 25px;
+  margin: 0 20px 20px;
+  border-radius: 0 0 14px 14px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  background: #ead8cf;
+  color: #5a392f;
+  padding: 30px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+}
